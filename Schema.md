@@ -4,7 +4,7 @@ Welcome to the MERN-Rabbit-Derby wiki!
 
 | Column Name     | Data Type   | Details  |
 | --------------- |:-----------:| :-----:|
-| `user`          |integer      | null:false primary key|
+| `user`          | integer      | null:false primary key|
 | `username` 	  | string	| null: false |
 | `score`	  | integer	| null: false |
 | `date`          | datetime    | null: false |
@@ -16,7 +16,7 @@ Welcome to the MERN-Rabbit-Derby wiki!
 | Column Name     | Data Type   | Details   |
 | --------------- |:-----------:| :--------:|
 | `user`          | integer     | null:false, primary key|
-| `tiles` 	  | integer	| null: false, indexed|
+| `tiles` 	  | string	| null: false, indexed|
 | `date`	  | date	| null: false |
 | `created_at`	  | datetime	| null: false |
 | `updated_at`	  | datetime	| null: false |
