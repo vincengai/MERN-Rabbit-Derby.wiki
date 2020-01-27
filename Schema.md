@@ -1,6 +1,5 @@
 Welcome to the MERN-Rabbit-Derby wiki!
 
-Welcome to the FullStack-Project- wiki!
 # Highscore #
 
 | Column Name     | Data Type   | Details  |
